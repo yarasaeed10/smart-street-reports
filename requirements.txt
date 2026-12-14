@@ -1,0 +1,5 @@
+torch>=2.0
+transformers>=4.40
+pillow>=10.0
+requests>=2.31
+jupyter>=1.0
